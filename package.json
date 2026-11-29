@@ -1,0 +1,24 @@
+{
+  "name": "shamba-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["frontend", "backend", "shared"],
+  "overrides": { "vite": "6.4.6" },
+  "scripts": {
+    "dev": "npm run build --workspace shared && npm run dev --workspace frontend",
+    "dev:backend": "npm run build --workspace shared && npm run dev --workspace backend",
+    "lint": "eslint playwright.config.ts && npm run lint --workspaces --if-present",
+    "typecheck": "npm run build --workspace shared && npm run typecheck --workspaces --if-present",
+    "test": "npm run build --workspace shared && npm run test --workspaces --if-present",
+    "build": "npm run build --workspace shared && npm run build --workspace backend && npm run build --workspace frontend",
+    "e2e": "npm run build --workspace shared && playwright test",
+    "test:e2e": "npm run e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@sparticuz/chromium": "^158.0.0",
+    "typescript": "^5.7.3",
+    "vitest": "^4.1.12"
+  }
+}
