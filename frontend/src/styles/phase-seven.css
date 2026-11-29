@@ -1,0 +1,6 @@
+.offline-readiness { margin-top: 8px !important; color: #28603a; font-weight: 700; }
+.install-panel { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 9px 11px; margin-top: 14px; padding: 13px 0; border-top: 1px solid #e7ede6; }
+.install-mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: #eaf6e9; color: #246238; font-size: 22px; font-weight: 800; }
+.install-copy strong { display: block; color: #314438; font-size: 14px; }
+.install-copy p { margin: 5px 0 0; color: #6a776d; font-size: 12px; line-height: 1.4; }
+.install-button { grid-column: 2; min-height: 44px; font-size: 13px; }
